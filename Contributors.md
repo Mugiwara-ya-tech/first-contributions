@@ -43,7 +43,8 @@
 - [Abhinav Singh Chilwal](https://github.com/abhinavchilwal-star)
 - [Vinay] (https://github.com/AtlaVinay555)
 - [Phant0m1zed](https://github.com/Phant0m1zed/)
-- [yellowstick]
+- [Prateek Verma] (https://github.com/Mugiwara-ya-tech)
+[yellowstick]
 - [Adi Arora] https://github.com/adiarora06
 - [SusheelKrishna-Doraemon](https://github.com/JabadeSusheelKrishna)
 - [suvinn](https://github.com/suvinn)
